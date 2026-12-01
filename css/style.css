@@ -243,7 +243,7 @@ h1, h2, h3, p {
       rgba(0, 0, 0, 0.55),
       rgba(0, 0, 0, 0.7)
     ),
-    url("../images/hero.jpg") center / cover no-repeat,
+    url("../images/anastase-maragos-FP7cfYPPUKM-unsplash.jpg") center / cover no-repeat,
     var(--fond-noir);
   color: #fff;
 }
