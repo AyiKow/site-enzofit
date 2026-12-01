@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Coaching sportif</title>
+
+  <!-- Police Inter (repli quand SF Pro n'est pas installee) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+
+  <!-- Feuille de style : tout le design est dedans -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- =====================================================
+       NAVIGATION
+       ===================================================== -->
+  <header class="nav">
+    <div class="conteneur nav__contenu">
+      <a class="nav__logo" href="#accueil">[Nom du coach]</a>
+
+      <nav class="nav__liens" aria-label="Menu principal">
+        <a class="nav__lien-texte" href="#programmes">Programmes</a>
+        <a class="nav__lien-texte" href="#methode">Méthode</a>
+        <a class="nav__lien-texte" href="#coach">Coach</a>
+        <a class="nav__lien-texte" href="#faq">Questions</a>
+        <a class="nav__bouton" href="#contact">Bilan gratuit</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===================================================
+         ACCUEIL
+         =================================================== -->
+    <section class="hero" id="accueil">
+      <div class="conteneur">
+
+        <h1 class="hero__titre">
+          Votre meilleure forme. Un plan, chaque semaine.
+        </h1>
+
+        <p class="hero__texte">
+          Un programme écrit pour vous, suivi séance après séance
+          et ajusté selon vos résultats.
+          [Votre promesse en une phrase.]
+        </p>
+
+        <div class="hero__actions">
+          <a class="bouton" href="#contact">
+            Réserver un bilan gratuit
+          </a>
+          <a class="lien" href="#programmes">
+            Voir les programmes
+          </a>
+        </div>
+
+        <!-- Apercu d'une seance -->
+        <div class="seance">
+          <div class="seance__entete">
+            <h2 class="seance__titre">Haut du corps</h2>
+            <span class="seance__etiquette">Exemple de séance</span>
+          </div>
+
+          <div class="exercice exercice--titres">
+            <span>Exercice</span>
+            <span class="exercice__valeur">Séries</span>
+            <span class="exercice__valeur">Repos</span>
+          </div>
+
+          <div class="exercice">
+            <span class="exercice__nom">Développé couché</span>
+            <span class="exercice__valeur">4 × 6</span>
+            <span class="exercice__valeur">2'30</span>
+          </div>
+
+          <div class="exercice">
+            <span class="exercice__nom">Tractions</span>
+            <span class="exercice__valeur">4 × 6</span>
+            <span class="exercice__valeur">2'30</span>
+          </div>
+
+          <div class="exercice">
+            <span class="exercice__nom">Développé incliné haltères</span>
+            <span class="exercice__valeur">3 × 10</span>
+            <span class="exercice__valeur">1'30</span>
+          </div>
+
+          <div class="exercice">
+            <span class="exercice__nom">Rowing barre</span>
+            <span class="exercice__valeur">3 × 10</span>
+            <span class="exercice__valeur">1'30</span>
+          </div>
+
+          <div class="exercice">
+            <span class="exercice__nom">Élévations latérales</span>
+            <span class="exercice__valeur">3 × 15</span>
+            <span class="exercice__valeur">1'00</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ===================================================
+         PROGRAMMES
+         Pour ajouter une offre : copier un bloc <article>.
+         =================================================== -->
+    <section class="section section--gris" id="programmes">
+      <div class="conteneur">
+
+        <p class="surtitre">Programmes</p>
+        <h2 class="titre">Choisissez votre façon de progresser.</h2>
+        <p class="intro">
+          [Une phrase pour expliquer ce qui change d'une offre
+          à l'autre.]
+        </p>
+
+        <div class="cartes">
+
+          <article class="carte">
+            <h3 class="carte__titre">Coaching en salle</h3>
+            <p class="carte__texte">
+              Séances en face à face, technique corrigée en direct.
+              [Durée, lieu, fréquence.]
+            </p>
+            <p class="carte__prix">[Votre prix] / séance</p>
+            <a class="lien" href="#contact">Demander</a>
+          </article>
+
+          <article class="carte carte--noire">
+            <span class="carte__etiquette">Le plus demandé</span>
+            <h3 class="carte__titre">Coaching en ligne</h3>
+            <p class="carte__texte">
+              Programme personnalisé, retours vidéo, point chaque
+              semaine. [Outil de suivi, délai de réponse.]
+            </p>
+            <p class="carte__prix">[Votre prix] / mois</p>
+            <a class="lien" href="#contact">Demander</a>
+          </article>
+
+          <article class="carte">
+            <h3 class="carte__titre">Programme sur mesure</h3>
+            <p class="carte__texte">
+              Un cycle de 8 à 12 semaines à suivre en autonomie.
+              [Contenu exact.]
+            </p>
+            <p class="carte__prix">[Votre prix] / cycle</p>
+            <a class="lien" href="#contact">Demander</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ===================================================
+         METHODE
+         =================================================== -->
+    <section class="section section--noire" id="methode">
+      <div class="conteneur">
+
+        <p class="surtitre">Méthode</p>
+        <h2 class="titre">Simple, suivie, ajustée.</h2>
+
+        <div class="etapes">
+
+          <div class="etape">
+            <p class="etape__numero">01</p>
+            <h3 class="etape__titre">Bilan</h3>
+            <p class="etape__texte">
+              Objectifs, niveau, blessures passées, matériel
+              et créneaux disponibles.
+            </p>
+          </div>
+
+          <div class="etape">
+            <p class="etape__numero">02</p>
+            <h3 class="etape__titre">Programme</h3>
+            <p class="etape__texte">
+              Exercices, séries, répétitions et temps de repos
+              pour chaque séance.
+            </p>
+          </div>
+
+          <div class="etape">
+            <p class="etape__numero">03</p>
+            <h3 class="etape__titre">Suivi</h3>
+            <p class="etape__texte">
+              Vous notez vos charges et vos ressentis.
+              Je relis et je réponds.
+            </p>
+          </div>
+
+          <div class="etape">
+            <p class="etape__numero">04</p>
+            <h3 class="etape__titre">Ajustement</h3>
+            <p class="etape__texte">
+              Chaque semaine, charge et volume évoluent
+              selon vos résultats.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ===================================================
+         COACH
+         =================================================== -->
+    <section class="section" id="coach">
+      <div class="conteneur coach">
+
+        <div class="coach__photo">[Photo du coach]</div>
+
+        <div>
+          <p class="surtitre">Le coach</p>
+          <h2 class="titre">[Votre nom]</h2>
+          <p class="coach__texte">
+            [Présentez votre parcours en trois phrases :
+            votre pratique, votre expérience, votre approche.]
+          </p>
+
+          <ul class="coach__liste">
+            <li>[Diplôme ou certification]</li>
+            <li>[Spécialités : prise de masse, perte de poids…]</li>
+            <li>[Zone d'intervention et langues parlées]</li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ===================================================
+         AVIS
+         =================================================== -->
+    <section class="section section--gris" id="avis">
+      <div class="conteneur">
+
+        <p class="surtitre">Avis</p>
+        <h2 class="titre">Ils ont commencé comme vous.</h2>
+
+        <div class="avis">
+
+          <figure class="avis__carte">
+            <blockquote class="avis__texte">
+              [Témoignage réel d'un client : objectif de départ
+              et résultat.]
+            </blockquote>
+            <figcaption class="avis__auteur">
+              [Prénom], [durée du suivi]
+            </figcaption>
+          </figure>
+
+          <figure class="avis__carte">
+            <blockquote class="avis__texte">
+              [Témoignage réel d'un client.]
+            </blockquote>
+            <figcaption class="avis__auteur">
+              [Prénom], [durée du suivi]
+            </figcaption>
+          </figure>
+
+          <figure class="avis__carte">
+            <blockquote class="avis__texte">
+              [Témoignage réel d'un client.]
+            </blockquote>
+            <figcaption class="avis__auteur">
+              [Prénom], [durée du suivi]
+            </figcaption>
+          </figure>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ===================================================
+         FAQ
+         Pour ajouter une question : copier un bloc <details>.
+         =================================================== -->
+    <section class="section" id="faq">
+      <div class="conteneur">
+
+        <h2 class="titre" style="text-align: center;">
+          Questions fréquentes
+        </h2>
+
+        <div class="faq">
+
+          <details>
+            <summary>Je suis débutant, est-ce adapté ?</summary>
+            <p>[Votre réponse.]</p>
+          </details>
+
+          <details>
+            <summary>Combien de séances par semaine ?</summary>
+            <p>[Votre réponse.]</p>
+          </details>
+
+          <details>
+            <summary>Faut-il une salle de sport ?</summary>
+            <p>[Votre réponse.]</p>
+          </details>
+
+          <details>
+            <summary>Comment se déroule le bilan gratuit ?</summary>
+            <p>[Votre réponse.]</p>
+          </details>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ===================================================
+         CONTACT
+         Le formulaire n'envoie rien pour l'instant :
+         il faudra le relier à un service d'e-mail.
+         =================================================== -->
+    <section class="section section--noire" id="contact">
+      <div class="conteneur contact">
+
+        <div>
+          <p class="surtitre">Contact</p>
+          <h2 class="titre">Réservez votre bilan gratuit.</h2>
+          <p class="intro">
+            30 minutes pour parler de votre objectif et choisir
+            le bon programme. Réponse sous [délai].
+          </p>
+          <p class="contact__infos">
+            [E-mail] · [Téléphone] · [Instagram]
+          </p>
+        </div>
+
+        <form class="formulaire">
+
+          <div class="champ">
+            <label for="nom">Nom</label>
+            <input id="nom" name="nom" type="text">
+          </div>
+
+          <div class="champ">
+            <label for="email">E-mail</label>
+            <input id="email" name="email" type="email">
+          </div>
+
+          <div class="champ">
+            <label for="objectif">Votre objectif</label>
+            <textarea id="objectif" name="objectif" rows="4">
+            </textarea>
+          </div>
+
+          <button class="bouton" type="submit">
+            Envoyer ma demande
+          </button>
+
+        </form>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- =======================================================
+       PIED DE PAGE
+       ======================================================= -->
+  <footer class="pied">
+    <div class="conteneur pied__contenu">
+      <span>© [Année] [Nom du coach]</span>
+      <span>Mentions légales · Confidentialité</span>
+    </div>
+  </footer>
+
+</body>
+</html>

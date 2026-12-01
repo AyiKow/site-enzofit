@@ -1,0 +1,617 @@
+/* ==========================================================
+   SITE COACHING SPORTIF - FEUILLE DE STYLE
+   ----------------------------------------------------------
+   Sommaire :
+   1. Variables (couleurs, polices, tailles)
+   2. Base (reset, texte, liens)
+   3. Composants (boutons, titres, conteneurs)
+   4. Navigation
+   5. Accueil (hero)
+   6. Programmes
+   7. Methode
+   8. Coach
+   9. Avis
+   10. FAQ
+   11. Contact
+   12. Pied de page
+   13. Mobile
+   ========================================================== */
+
+
+/* ==========================================================
+   1. VARIABLES
+   Pour changer l'allure du site, modifiez ces valeurs.
+   ========================================================== */
+:root {
+  /* Couleurs */
+  --fond:        #fbfbfd;
+  --fond-gris:   #f5f5f7;
+  --fond-noir:   #111113;
+  --texte:       #1d1d1f;
+  --texte-doux:  #6e6e73;
+  --texte-clair: #f5f5f7;
+  --accent:      #c2410c;
+  --accent-clair:#ff9a6b;
+  --trait:       #d2d2d7;
+
+  /* Polices */
+  --police: "SF Pro Display", -apple-system, "Inter",
+            "Helvetica Neue", Arial, sans-serif;
+
+  /* Formes */
+  --rayon-carte: 28px;
+  --rayon-champ: 12px;
+  --largeur:     1080px;
+}
+
+
+/* ==========================================================
+   2. BASE
+   ========================================================== */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+  background: var(--fond);
+  color: var(--texte);
+  font-family: var(--police);
+  font-size: 17px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+h1, h2, h3, p {
+  margin: 0;
+}
+
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+
+/* ==========================================================
+   3. COMPOSANTS
+   ========================================================== */
+
+/* Conteneur centre, utilise dans toutes les sections */
+.conteneur {
+  max-width: var(--largeur);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Une section = un grand bloc vertical */
+.section {
+  padding: 120px 0;
+}
+
+.section--gris  { background: var(--fond-gris); }
+.section--noire {
+  background: var(--fond-noir);
+  color: var(--texte-clair);
+}
+
+/* Petit texte au-dessus d'un titre */
+.surtitre {
+  margin-bottom: 12px;
+  color: var(--accent);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.section--noire .surtitre {
+  color: var(--accent-clair);
+}
+
+/* Titre de section */
+.titre {
+  font-size: clamp(36px, 5.5vw, 56px);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+  text-wrap: balance;
+}
+
+.intro {
+  max-width: 600px;
+  margin-top: 16px;
+  color: var(--texte-doux);
+  font-size: 21px;
+  line-height: 1.4;
+}
+.section--noire .intro {
+  color: #a1a1a6;
+}
+
+/* Bouton rond (action principale) */
+.bouton {
+  display: inline-block;
+  padding: 14px 28px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff;
+  font: inherit;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.bouton:hover {
+  filter: brightness(1.1);
+}
+
+/* Lien avec fleche (action secondaire) */
+.lien {
+  color: var(--accent);
+  font-size: 19px;
+  font-weight: 500;
+}
+.lien::after {
+  content: " \203A";
+}
+.lien:hover {
+  text-decoration: underline;
+}
+.section--noire .lien {
+  color: var(--accent-clair);
+}
+
+
+/* ==========================================================
+   4. NAVIGATION
+   Barre fixe en haut, translucide, avec flou.
+   ========================================================== */
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(251, 251, 253, 0.8);
+  backdrop-filter: saturate(180%) blur(20px);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.nav__contenu {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  height: 56px;
+}
+
+.nav__logo {
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.nav__liens {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  font-size: 14px;
+}
+.nav__liens a:hover {
+  color: var(--accent);
+}
+
+.nav__bouton {
+  padding: 7px 16px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 500;
+}
+.nav__liens a.nav__bouton:hover {
+  color: #fff;
+  filter: brightness(1.1);
+}
+
+
+/* ==========================================================
+   5. ACCUEIL (HERO)
+   Gros titre centre, puis une carte "seance du jour".
+   ========================================================== */
+.hero {
+  padding: 96px 0 0;
+  text-align: center;
+}
+
+.hero__titre {
+  max-width: 880px;
+  margin: 0 auto;
+  font-size: clamp(44px, 8vw, 88px);
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  line-height: 1;
+  text-wrap: balance;
+}
+
+.hero__texte {
+  max-width: 620px;
+  margin: 24px auto 0;
+  color: var(--texte-doux);
+  font-size: clamp(19px, 2.4vw, 24px);
+  line-height: 1.35;
+}
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 12px 28px;
+  margin-top: 32px;
+}
+
+/* Carte noire : apercu d'une seance */
+.seance {
+  max-width: 760px;
+  margin: 72px auto 0;
+  padding: 32px 32px 40px;
+  border-radius: var(--rayon-carte) var(--rayon-carte) 0 0;
+  background: var(--fond-noir);
+  color: var(--texte-clair);
+  text-align: left;
+}
+
+.seance__entete {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #38383a;
+}
+
+.seance__titre {
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.seance__etiquette {
+  color: #a1a1a6;
+  font-size: 15px;
+}
+
+/* Une ligne d'exercice : nom | series | repos */
+.exercice {
+  display: grid;
+  grid-template-columns: 1fr 72px 64px;
+  gap: 12px;
+  padding: 16px 0;
+  border-bottom: 1px solid #38383a;
+  font-variant-numeric: tabular-nums;
+}
+.exercice:last-child {
+  border-bottom: 0;
+}
+.exercice__nom {
+  font-weight: 500;
+}
+.exercice__valeur {
+  color: #a1a1a6;
+  text-align: right;
+}
+
+.exercice--titres {
+  padding: 12px 0;
+  color: #a1a1a6;
+  font-size: 13px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+
+/* ==========================================================
+   6. PROGRAMMES
+   Trois grandes cartes arrondies.
+   ========================================================== */
+.cartes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 20px;
+  margin-top: 56px;
+}
+
+.carte {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 40px 32px;
+  border-radius: var(--rayon-carte);
+  background: #fff;
+}
+
+.carte--noire {
+  background: var(--fond-noir);
+  color: var(--texte-clair);
+}
+
+.carte__etiquette {
+  align-self: flex-start;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.carte__titre {
+  font-size: 30px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+}
+
+.carte__texte {
+  color: var(--texte-doux);
+}
+.carte--noire .carte__texte {
+  color: #a1a1a6;
+}
+
+.carte__prix {
+  margin-top: auto;
+  padding-top: 24px;
+  font-size: 21px;
+  font-weight: 600;
+}
+
+.carte .lien {
+  font-size: 17px;
+}
+.carte--noire .lien {
+  color: var(--accent-clair);
+}
+
+
+/* ==========================================================
+   7. METHODE
+   Quatre etapes numerotees sur fond noir.
+   ========================================================== */
+.etapes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 40px;
+  margin-top: 64px;
+}
+
+.etape {
+  padding-top: 24px;
+  border-top: 1px solid #38383a;
+}
+
+.etape__numero {
+  color: var(--accent-clair);
+  font-size: 56px;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  line-height: 1;
+}
+
+.etape__titre {
+  margin: 16px 0 8px;
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.etape__texte {
+  color: #a1a1a6;
+}
+
+
+/* ==========================================================
+   8. COACH
+   Photo a gauche, texte a droite.
+   ========================================================== */
+.coach {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 64px;
+  align-items: center;
+}
+
+.coach__photo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 460px;
+  border-radius: var(--rayon-carte);
+  background: var(--fond-gris);
+  color: var(--texte-doux);
+  font-weight: 500;
+}
+
+.coach__texte {
+  margin-top: 20px;
+  color: var(--texte-doux);
+  font-size: 19px;
+}
+
+.coach__liste {
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.coach__liste li {
+  padding: 14px 0;
+  border-top: 1px solid var(--trait);
+}
+
+
+/* ==========================================================
+   9. AVIS
+   ========================================================== */
+.avis {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 20px;
+  margin-top: 56px;
+}
+
+.avis__carte {
+  margin: 0;
+  padding: 32px;
+  border-radius: var(--rayon-carte);
+  background: #fff;
+}
+
+.avis__texte {
+  margin: 0 0 20px;
+  font-size: 19px;
+  line-height: 1.4;
+}
+
+.avis__auteur {
+  color: var(--texte-doux);
+  font-size: 15px;
+}
+
+
+/* ==========================================================
+   10. FAQ
+   Utilise la balise <details> : aucun JavaScript necessaire.
+   ========================================================== */
+.faq {
+  max-width: 760px;
+  margin: 48px auto 0;
+}
+
+.faq details {
+  border-bottom: 1px solid var(--trait);
+}
+
+.faq summary {
+  padding: 22px 0;
+  font-size: 21px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  cursor: pointer;
+  list-style: none;
+}
+.faq summary::-webkit-details-marker {
+  display: none;
+}
+.faq summary::after {
+  content: "+";
+  float: right;
+  color: var(--accent);
+  font-weight: 400;
+}
+.faq details[open] summary::after {
+  content: "\2212";
+}
+
+.faq p {
+  padding: 0 0 22px;
+  color: var(--texte-doux);
+}
+
+
+/* ==========================================================
+   11. CONTACT
+   ========================================================== */
+.contact {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 64px;
+  align-items: start;
+}
+
+.contact__infos {
+  margin-top: 32px;
+  color: #a1a1a6;
+}
+
+.formulaire {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.champ {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.champ label {
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.champ input,
+.champ textarea {
+  padding: 14px 16px;
+  border: 1px solid #38383a;
+  border-radius: var(--rayon-champ);
+  background: #1c1c1e;
+  color: var(--texte-clair);
+  font: inherit;
+}
+
+.formulaire .bouton {
+  align-self: flex-start;
+}
+
+
+/* ==========================================================
+   12. PIED DE PAGE
+   ========================================================== */
+.pied {
+  padding: 24px 0;
+  background: var(--fond-gris);
+  color: var(--texte-doux);
+  font-size: 13px;
+}
+
+.pied__contenu {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px 24px;
+}
+
+
+/* ==========================================================
+   13. MOBILE
+   Sous 700px : on masque les liens, on reduit les espaces.
+   ========================================================== */
+@media (max-width: 700px) {
+  .nav__lien-texte {
+    display: none;
+  }
+  .section {
+    padding: 80px 0;
+  }
+  .hero {
+    padding-top: 64px;
+  }
+  .seance {
+    padding: 24px 20px 32px;
+  }
+}
+
+/* Respect des reglages d'accessibilite */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
