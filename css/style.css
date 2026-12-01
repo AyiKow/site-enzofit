@@ -226,8 +226,30 @@ h1, h2, h3, p {
    Gros titre centre, puis une carte "seance du jour".
    ========================================================== */
 .hero {
-  padding: 96px 0 0;
   text-align: center;
+}
+
+/* Bloc photo : image de fond + voile sombre pour lire le texte.
+   - Pour changer la photo : remplacez images/hero.jpg
+   - Pour un voile plus clair : baissez les 2 valeurs 0.55 et 0.7
+   - Si la photo est absente, le fond reste noir */
+.hero__fond {
+  display: flex;
+  align-items: center;
+  min-height: 680px;
+  padding: 120px 0;
+  background:
+    linear-gradient(
+      rgba(0, 0, 0, 0.55),
+      rgba(0, 0, 0, 0.7)
+    ),
+    url("../images/hero.jpg") center / cover no-repeat,
+    var(--fond-noir);
+  color: #fff;
+}
+
+.hero__fond .conteneur {
+  width: 100%;
 }
 
 .hero__titre {
@@ -243,7 +265,7 @@ h1, h2, h3, p {
 .hero__texte {
   max-width: 620px;
   margin: 24px auto 0;
-  color: var(--texte-doux);
+  color: #e5e5ea;
   font-size: clamp(19px, 2.4vw, 24px);
   line-height: 1.35;
 }
@@ -257,12 +279,17 @@ h1, h2, h3, p {
   margin-top: 32px;
 }
 
-/* Carte noire : apercu d'une seance */
+/* Le lien clair sur la photo */
+.hero__fond .lien {
+  color: var(--accent-clair);
+}
+
+/* Carte noire : apercu d'une seance, sous la photo */
 .seance {
   max-width: 760px;
-  margin: 72px auto 0;
+  margin: 80px auto 0;
   padding: 32px 32px 40px;
-  border-radius: var(--rayon-carte) var(--rayon-carte) 0 0;
+  border-radius: var(--rayon-carte);
   background: var(--fond-noir);
   color: var(--texte-clair);
   text-align: left;
@@ -601,8 +628,9 @@ h1, h2, h3, p {
   .section {
     padding: 80px 0;
   }
-  .hero {
-    padding-top: 64px;
+  .hero__fond {
+    min-height: 560px;
+    padding: 88px 0;
   }
   .seance {
     padding: 24px 20px 32px;

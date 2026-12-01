@@ -1,0 +1,9 @@
+PHOTO D'ACCUEIL
+===============
+Placez ici une photo nommee : hero.jpg
+
+Conseils :
+- Format horizontal (paysage), 1920 px de large minimum.
+- Poids maximum conseille : 400 Ko (compresser avec squoosh.app).
+- Sujet : salle de musculation, haltères au premier plan.
+- Photo libre de droits (Unsplash, Pexels) ou la votre.
